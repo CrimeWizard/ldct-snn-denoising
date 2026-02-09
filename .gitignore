@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Data (DO NOT TRACK)
+data/raw/
+data/processed/
+*.nii
+*.nii.gz
+*.dcm
+*.h5
+*.npz
+
+# Experiments / outputs
+experiments/
+results/
+checkpoints/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
